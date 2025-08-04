@@ -13,7 +13,7 @@
        }
        else
        {
-           $to = "abbasmohammeds2.ma@gmail.com";
+           $to = "matsm.asad@gmail.com";
 
            mail($to,$Subject,$Msg,$Email);
            header("Location: contact_us.php?success=data is successfully");
